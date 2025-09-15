@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  scraper:
+    build: .
+    container_name: indianexpress_scraper
+    volumes:
+      - .:/home/appuser/app
+    command: python scrape_business_articles.py
